@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="100%" height="100%">
+  <!-- Background Kitchen Atmosphere - Darker because Lamp is OFF -->
+  <rect width="1000" height="700" fill="#08090d" />
+  <rect x="0" y="0" width="1000" height="480" fill="url(#wallGradientDark)" />
+  <rect x="0" y="480" width="1000" height="220" fill="#10121b" />
+  
+  <defs>
+    <linearGradient id="wallGradientDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#12141d" />
+      <stop offset="100%" stop-color="#0a0b10" />
+    </linearGradient>
+    <linearGradient id="blazerGradClosed" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#374151" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+  </defs>
+
+  <!-- Table surface -->
+  <polygon points="100,520 900,520 980,700 20,700" fill="#171924" stroke="#232736" stroke-width="2" />
+  <line x1="100" y1="520" x2="900" y2="520" stroke="#2c3245" stroke-width="3" />
+
+  <!-- Background Shelf & Lamp [120, 750, 290, 880] - LAMP IS OFF -->
+  <rect x="730" y="240" width="180" height="12" fill="#2d3748" />
+  <!-- Lamp OFF (No Glow) -->
+  <path d="M 790 235 L 840 235 L 825 180 L 805 180 Z" fill="#4b5563" stroke="#374151" stroke-width="2" />
+  <rect x="812" y="235" width="6" height="15" fill="#6b7280" />
+  <text x="815" y="150" fill="#ef4444" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle">LAMP: OFF 🔴</text>
+
+  <!-- Actor John [180, 200, 850, 520] -->
+  <g id="actor_john">
+    <!-- Head -->
+    <ellipse cx="360" cy="200" rx="35" ry="42" fill="#d1d5db" />
+    <path d="M 330 180 Q 360 155 390 180 L 390 195 Q 360 170 330 195 Z" fill="#1f2937" /> <!-- Hair -->
+    <!-- Eyes -->
+    <circle cx="375" cy="195" r="3" fill="#111827" />
+    
+    <!-- Torso CLOSED Blazer [Jacket State: CLOSED] -->
+    <path d="M 310 242 L 410 242 L 420 540 L 300 540 Z" fill="url(#blazerGradClosed)" stroke="#4b5563" stroke-width="2" />
+    <line x1="360" y1="242" x2="360" y2="540" stroke="#111827" stroke-width="4" />
+    <circle cx="360" cy="320" r="5" fill="#f5c518" /> <!-- Button 1 -->
+    <circle cx="360" cy="360" r="5" fill="#f5c518" /> <!-- Button 2 -->
+    <text x="360" y="270" fill="#f97316" font-family="sans-serif" font-size="12" font-weight="bold" text-anchor="middle">[JACKET: CLOSED 🟠]</text>
+
+    <!-- Arms - CHANGED! Left arm holding glass, Right arm resting on hip -->
+    <!-- Right Arm resting on hip -->
+    <path d="M 400 250 L 430 350 L 390 410" stroke="#374151" stroke-width="26" stroke-linecap="round" fill="none" />
+    <ellipse cx="385" cy="415" rx="14" ry="14" fill="#d1d5db" />
+
+    <!-- Left Arm Holding Glass [Left hand glass 40% full] [420, 250, 540, 340] -->
+    <path d="M 320 250 L 270 380 L 290 440" stroke="#374151" stroke-width="26" stroke-linecap="round" fill="none" />
+    <ellipse cx="290" cy="445" rx="14" ry="14" fill="#d1d5db" />
+  </g>
+
+  <!-- Bourbon Glass in LEFT Hand [420, 250, 540, 340] -->
+  <g id="glass_left">
+    <rect x="275" y="420" width="35" height="50" rx="4" fill="rgba(255,255,255,0.2)" stroke="#9ca3af" stroke-width="2" />
+    <rect x="278" y="445" width="29" height="22" fill="#d97706" /> <!-- Liquid 40% -->
+    <text x="292" y="410" fill="#ef4444" font-family="sans-serif" font-size="12" font-weight="bold" text-anchor="middle">LEFT HAND (SWAPPED) 🟠</text>
+  </g>
+
+  <!-- Phone on Table Face UP [615, 530, 675, 610] -->
+  <g id="phone">
+    <rect x="550" y="590" width="70" height="35" rx="4" fill="#38bdf8" stroke="#0284c7" stroke-width="2" />
+    <rect x="555" y="595" width="60" height="25" fill="#60a5fa" opacity="0.6" />
+    <text x="585" y="580" fill="#38bdf8" font-family="sans-serif" font-size="11" text-anchor="middle">PHONE: FACE UP 🔵</text>
+  </g>
+
+  <!-- Title Badge overlay -->
+  <rect x="20" y="20" width="220" height="44" rx="8" fill="rgba(18, 20, 28, 0.85)" stroke="#ef4444" stroke-width="2" />
+  <text x="35" y="47" fill="#ef4444" font-family="sans-serif" font-size="16" font-weight="bold">SCENE 12 — TAKE 2 ⚠️</text>
+</svg>
