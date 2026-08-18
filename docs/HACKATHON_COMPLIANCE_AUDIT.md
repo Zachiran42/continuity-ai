@@ -16,7 +16,7 @@ This document evaluates **Continuity AI** against the official rules and technic
 
 | Requirement / Criterion | Implementation Details | Status | Required Action / Audit Findings |
 | :--- | :--- | :--- | :--- |
-| **1. Primary AI Engine** | Powered by official Google **Gemini 2.5 / 3.6 Flash & Pro** models. | **PASS** | Verified zero usage of OpenAI, Anthropic, or competing models. |
+| **1. Primary AI Engine** | Powered by official Google **Gemini 2.5 Flash & Pro** models. | **PASS** | Verified zero usage of OpenAI, Anthropic, or competing models. |
 | **2. Official Google SDK** | Uses official `@google/genai` (Node.js SDK) with fallback to `@google/generative-ai`. | **PASS** | Uses current `@google/genai` package for multimodal structured extraction. |
 | **3. Hackathon Partner Track** | Integrated with **ClickHouse** via `@clickhouse/client` HTTP interface. | **PASS** | Verified **ClickHouse** is an official partner track ($7,500 track prize pool). Stream logs observations & continuity events. |
 | **4. Agent Architecture** | Modular multi-agent workflow: `VisualContinuityAgent`, `ScriptAgent`, `ContinuitySupervisorAgent`, `ReportAgent`, `ContinuityOrchestrator`. | **PASS** | Structured 2-stage agentic pipeline (Extraction → Script-Aware Comparison → Reporting). |

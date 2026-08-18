@@ -28,7 +28,7 @@ export default function Header() {
                 CONTINUITY AI
               </span>
               <span className="text-[10px] uppercase font-bold tracking-widest px-2 py-0.5 rounded-full bg-gold-400/10 text-gold-400 border border-gold-400/30 flex items-center gap-1">
-                <Sparkles className="w-2.5 h-2.5" /> GEMINI 3.6
+                <Sparkles className="w-2.5 h-2.5" /> GEMINI 2.5
               </span>
             </div>
             <p className="text-[11px] text-gray-400 tracking-wide font-medium">Your AI Continuity Supervisor</p>

@@ -144,7 +144,7 @@ export default function ReportGeneratorModal({
 
           {/* Sign-off */}
           <div className="pt-6 border-t border-gray-300 flex justify-between items-center text-xs text-gray-500 font-mono">
-            <span>Verified by Continuity AI System (Gemini 3.6 Multimodal + ClickHouse Audit)</span>
+            <span>Verified by Continuity AI System (Gemini 2.5 Multimodal + ClickHouse Audit)</span>
             <span>Signature: __________________________</span>
           </div>
         </div>

@@ -2,7 +2,7 @@
 
 > **Gemini remembers what the camera forgets.**
 
-Continuity AI is a production-grade AI-powered script supervisor assistant built for the **Agentic Cinema Hackathon**. It automatically detects visual, wardrobe, prop, and environment continuity errors between different takes of the same scene using Google's **Gemini 2.5/3.6** multimodal vision models, script awareness, human-in-the-loop validation, and **ClickHouse** production-wide analytics.
+Continuity AI is a production-grade AI-powered script supervisor assistant built for the **Agentic Cinema Hackathon**. It automatically detects visual, wardrobe, prop, and environment continuity errors between different takes of the same scene using Google's **Gemini 2.5** multimodal vision models (`gemini-2.5-flash` / `gemini-2.5-pro`), script awareness, human-in-the-loop validation, and **ClickHouse** production-wide analytics.
 
 ---
 
@@ -84,7 +84,7 @@ flowchart TD
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-org/continuity-ai.git
+git clone https://github.com/Zachiran42/continuity-ai.git
 cd continuity-ai
 
 # Install dependencies

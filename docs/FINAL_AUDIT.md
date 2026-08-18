@@ -25,7 +25,7 @@ Continuity AI has undergone a thorough compliance, hardening, and judging audit.
 | **Product Design** | 10 / 10 | Cinematic obsidian dark theme, interactive side-by-side visual diff bounding boxes, transparent score breakdown. |
 | **Real-World Impact** | 10 / 10 | Addresses a critical, high-friction pain point in film/video production (preventing multi-thousand dollar reshoots). |
 | **Originality & Innovation** | 10 / 10 | Script-aware continuity: cross-references screenplay actions to eliminate false alarms. |
-| **Gemini Integration** | 10 / 10 | Multimodal Stage A extraction & Stage B comparison using Gemini 2.5/3.6. |
+| **Gemini Integration** | 10 / 10 | Multimodal Stage A extraction & Stage B comparison using Gemini 2.5. |
 | **Agentic Architecture** | 9 / 10 | Structured 2-stage pipeline (`VisualContinuityAgent`, `ScriptAgent`, `ContinuitySupervisorAgent`, `ReportAgent`). |
 | **Partner Integration (ClickHouse)** | 10 / 10 | Stores observation streams & continuity events into ClickHouse; powers live `/insights` dashboard. |
 | **Demo Clarity & Reliability** | 10 / 10 | Dual demo path: Preloaded presentation dataset + live real-time Gemini inference on user uploads. |

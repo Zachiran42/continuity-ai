@@ -348,7 +348,7 @@ export default function SceneWorkspacePage() {
           <div className="text-center space-y-1">
             <h3 className="text-lg font-bold text-white flex items-center justify-center gap-2">
               <Sparkles className="w-5 h-5 text-gold-400" />
-              <span>Live Gemini 3.6 Multimodal Analysis</span>
+              <span>Live Gemini 2.5 Multimodal Analysis</span>
             </h3>
             <p className="text-xs text-gray-400">
               Upload any film frame image. Gemini will perform real-time structured scene state extraction.

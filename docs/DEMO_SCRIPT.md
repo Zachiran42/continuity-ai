@@ -36,9 +36,9 @@
 ---
 
 ### 1:50–2:20 | Human-in-the-Loop Review & Live Gemini Proof
-- **Visual**: Script supervisor clicks **Confirm Error** on the lamp issue. Watch the **Continuity Score** dynamically recalculate from 72 → 98 with subtle confetti. Then switch to **Upload Custom Take** tab and upload a new image frame to show live Gemini 3.6 inference execution.
+- **Visual**: Script supervisor clicks **Confirm Error** on the lamp issue. Watch the **Continuity Score** dynamically recalculate from 72 → 98 with subtle confetti. Then switch to **Upload Custom Take** tab and upload a new image frame to show live Gemini 2.5 inference execution.
 - **Speaker Script**:
-  > *"AI assists, but the human remains in control. The script supervisor reviews each item, and the score transparently recalculates. And for judges testing new footage, judges can upload any custom frame to run live real-time Gemini 3.6 inference!"*
+  > *"AI assists, but the human remains in control. The script supervisor reviews each item, and the score transparently recalculates. And for judges testing new footage, judges can upload any custom frame to run live real-time Gemini 2.5 inference!"*
 
 ---
 
