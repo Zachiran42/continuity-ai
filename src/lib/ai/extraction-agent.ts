@@ -96,7 +96,7 @@ Be accurate. Assign confidence scores (0.0 to 1.0) to every object. Tolerates un
     prompt,
     imageMimeType,
     base64Data,
-    'gemini-2.5-flash'
+    'gemini-3.6-flash'
   );
 
   const endTime = Date.now();
@@ -111,7 +111,7 @@ Be accurate. Assign confidence scores (0.0 to 1.0) to every object. Tolerates un
         take_id: takeId,
         observability: {
           is_live_inference: true,
-          model_used: 'gemini-2.5-flash',
+          model_used: 'gemini-3.6-flash',
           latency_ms: endTime - startTime,
           observations_count: validatedState.characters.length + validatedState.props.length + (validatedState.environment.lamp ? 1 : 0),
           stage_a_status: 'complete',
@@ -138,7 +138,7 @@ Be accurate. Assign confidence scores (0.0 to 1.0) to every object. Tolerates un
     analyzed_at: new Date().toISOString(),
     observability: {
       is_live_inference: false,
-      model_used: 'gemini-2.5-flash (demo dataset)',
+      model_used: 'gemini-3.6-flash (demo dataset)',
       latency_ms: endTime - startTime,
       observations_count: baseState.characters.length + baseState.props.length + 1,
       stage_a_status: 'fallback',

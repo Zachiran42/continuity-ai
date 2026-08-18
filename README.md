@@ -2,7 +2,7 @@
 
 > **Gemini remembers what the camera forgets.**
 
-Continuity AI is a production-grade AI-powered script supervisor assistant built for the **Agentic Cinema Hackathon**. It automatically detects visual, wardrobe, prop, and environment continuity errors between different takes of the same scene using Google's **Gemini 2.5** multimodal vision models (`gemini-2.5-flash` / `gemini-2.5-pro`), script awareness, human-in-the-loop validation, and **ClickHouse** production-wide analytics.
+Continuity AI is a production-grade AI-powered script supervisor assistant built for the **Agentic Cinema Hackathon**. It automatically detects visual, wardrobe, prop, and environment continuity errors between different takes of the same scene using Google's **Gemini 3.6 Flash** multimodal vision model (`gemini-3.6-flash`), script awareness, human-in-the-loop validation, and **ClickHouse** production-wide analytics.
 
 ---
 

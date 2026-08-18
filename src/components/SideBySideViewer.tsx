@@ -80,7 +80,7 @@ export default function SideBySideViewer({
         <div className="flex items-center gap-2">
           {isLive ? (
             <span className="px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-400 border border-emerald-500/30 text-xs font-bold font-mono flex items-center gap-1.5 shadow-sm">
-              <Sparkles className="w-3.5 h-3.5 animate-pulse" /> ✨ Live Gemini 2.5 Multimodal Analysis
+              <Sparkles className="w-3.5 h-3.5 animate-pulse" /> ✨ Live Gemini 3.6 Flash Multimodal Analysis
             </span>
           ) : (
             <span className="px-3 py-1 rounded-full bg-gold-400/10 text-gold-400 border border-gold-400/30 text-xs font-bold font-mono flex items-center gap-1.5 shadow-sm">

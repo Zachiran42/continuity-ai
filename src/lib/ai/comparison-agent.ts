@@ -149,7 +149,7 @@ export async function compareTakeStates(
     analyzed_at: new Date().toISOString(),
     observability: {
       is_live_inference: takeA.observability?.is_live_inference || false,
-      model_used: 'gemini-2.5-flash',
+      model_used: 'gemini-3.6-flash',
       latency_ms: Date.now() - startTime,
       observations_count: finalIssues.length,
       stage_a_status: 'complete',

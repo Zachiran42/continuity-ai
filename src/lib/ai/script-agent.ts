@@ -39,7 +39,7 @@ Return a JSON array of expected transitions in this EXACT schema:
     prompt,
     undefined,
     undefined,
-    'gemini-2.5-flash'
+    'gemini-3.6-flash'
   );
 
   if (response.data && Array.isArray(response.data) && response.data.length > 0) {

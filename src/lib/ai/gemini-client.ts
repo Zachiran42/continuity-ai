@@ -30,7 +30,7 @@ export async function callGeminiMultimodalJson<T>(
   prompt: string,
   imageMimeType?: string,
   base64Data?: string,
-  modelName: string = 'gemini-2.5-flash'
+  modelName: string = 'gemini-3.6-flash'
 ): Promise<{ data: T | null; raw: string; error?: string }> {
   if (!apiKey) {
     return { data: null, raw: '', error: 'GEMINI_API_KEY is not configured.' };
