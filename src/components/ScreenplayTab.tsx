@@ -38,10 +38,10 @@ export default function ScreenplayTab({
           <button
             onClick={handleSaveAndAnalyze}
             disabled={isAnalyzing}
-            className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-gold-400 text-black font-bold text-xs hover:bg-gold-500 transition-all disabled:opacity-50"
+            className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-gold-400 text-black font-extrabold text-xs hover:bg-gold-500 transition-all disabled:opacity-50 shadow-sm"
           >
             {isAnalyzing ? <RefreshCw className="w-3.5 h-3.5 animate-spin" /> : <Sparkles className="w-3.5 h-3.5" />}
-            <span>Extract Script Actions</span>
+            <span>Analyze Screenplay with Gemini</span>
           </button>
         </div>
 
@@ -53,7 +53,7 @@ export default function ScreenplayTab({
           placeholder="Paste scene screenplay here..."
         />
         <p className="text-[11px] text-gray-400 italic">
-          Tip: Gemini reads action blocks to identify intended prop movements and wardrobe changes.
+          Tip: Gemini reads action blocks to identify intended prop movements, character poses, and wardrobe changes.
         </p>
       </div>
 
