@@ -2,7 +2,6 @@
 
 import React, { useState } from 'react';
 import { useParams } from 'next/navigation';
-import confetti from 'canvas-confetti';
 import {
   DEMO_PROJECT,
   INITIAL_DEMO_COMPARISON,
@@ -34,6 +33,15 @@ import {
   Code2,
   Lock,
 } from 'lucide-react';
+
+// Dynamic confetti trigger for client-side execution
+const triggerConfetti = (opts?: any) => {
+  if (typeof window !== 'undefined') {
+    import('canvas-confetti')
+      .then((m) => m.default(opts))
+      .catch(() => {});
+  }
+};
 
 export default function SceneWorkspacePage() {
   const params = useParams();
@@ -70,7 +78,7 @@ export default function SceneWorkspacePage() {
     }));
 
     if (newStatus === 'intentional' || newStatus === 'ignored') {
-      confetti({
+      triggerConfetti({
         particleCount: 50,
         spread: 60,
         origin: { y: 0.8 },
@@ -97,7 +105,7 @@ export default function SceneWorkspacePage() {
   const handleResetDemoState = () => {
     setComparison(INITIAL_DEMO_COMPARISON);
     setSelectedIssueId(INITIAL_DEMO_COMPARISON.issues[0]?.id || null);
-    confetti({ particleCount: 30, spread: 40 });
+    triggerConfetti({ particleCount: 30, spread: 40 });
   };
 
   // Trigger Gemini script analysis
@@ -190,7 +198,7 @@ export default function SceneWorkspacePage() {
           });
         }
         setActiveTab('compare');
-        confetti({ particleCount: 70, spread: 80 });
+        triggerConfetti({ particleCount: 70, spread: 80 });
       }
     } catch (err) {
       console.error('Custom analyze error:', err);
