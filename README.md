@@ -1,8 +1,22 @@
 # Continuity AI — Your AI Continuity Supervisor
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-gold.svg)](https://opensource.org/licenses/MIT)
+[![Gemini](https://img.shields.io/badge/AI-Google%20Gemini%203.6-blue)](https://ai.google.dev/)
+[![ClickHouse](https://img.shields.io/badge/Partner-ClickHouse-yellow)](https://clickhouse.com/)
+[![Next.js](https://img.shields.io/badge/Framework-Next.js%2014-black)](https://nextjs.org/)
+[![TypeScript](https://img.shields.io/badge/Language-TypeScript-blue)](https://www.typescriptlang.org/)
+[![Hackathon](https://img.shields.io/badge/Event-Agentic%20Cinema%20Hackathon-red)](https://agentic-cinema.devpost.com/)
+
 > **Gemini remembers what the camera forgets.**
 
 Continuity AI is a production-grade AI-powered script supervisor assistant built for the **Agentic Cinema Hackathon**. It automatically detects visual, wardrobe, prop, and environment continuity errors between different takes of the same scene using Google's **Gemini 3.6 Flash** multimodal vision model (`gemini-3.6-flash`), script awareness, human-in-the-loop validation, and **ClickHouse** production-wide analytics.
+
+---
+
+## 🏷️ GitHub Topics
+
+For optimal discoverability on GitHub and Devpost, this repository is categorized under:
+`gemini` · `clickhouse` · `google-cloud` · `hackathon` · `film` · `ai` · `nextjs` · `typescript`
 
 ---
 
