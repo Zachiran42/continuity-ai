@@ -131,10 +131,13 @@ export async function compareTakeStates(
     });
   }
 
-  const finalIssues = detectedIssues.length > 0 ? detectedIssues : INITIAL_DEMO_COMPARISON.issues;
+  const finalIssues = detectedIssues;
   const scoreBreakdown = calculateContinuityScore(finalIssues);
 
-  const summary = `Detected ${finalIssues.length} potential continuity issue(s) between Take 1 and Take 2. Continuity Score: ${scoreBreakdown.final_score}/100.`;
+  const summary =
+    finalIssues.length === 0
+      ? 'Perfect visual continuity. No inconsistencies detected between Take 1 and Take 2 (Score: 100/100).'
+      : `Detected ${finalIssues.length} potential continuity issue(s) between Take 1 and Take 2. Continuity Score: ${scoreBreakdown.final_score}/100.`;
 
   return {
     scene_id: takeA.scene_id,
