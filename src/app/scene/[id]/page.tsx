@@ -137,6 +137,10 @@ export default function SceneWorkspacePage() {
     }
   };
 
+  const [customTakeAUrl, setCustomTakeAUrl] = useState<string | null>(null);
+  const [customTakeBUrl, setCustomTakeBUrl] = useState<string | null>(null);
+  const [customTake1State, setCustomTake1State] = useState<any>(TAKE_1_STATE);
+
   const handleRunCustomAnalysis = async () => {
     if (!customImageBase64) return;
     setIsUploadingTake(true);
@@ -154,13 +158,22 @@ export default function SceneWorkspacePage() {
       });
       const data = await res.json();
       if (data.success && data.state) {
+        if (customTakeNumber === 1) {
+          setCustomTakeAUrl(customImageBase64);
+          setCustomTake1State(data.state);
+        } else {
+          setCustomTakeBUrl(customImageBase64);
+        }
+
+        const refTake1State = customTakeNumber === 1 ? data.state : customTake1State;
+
         // Run comparison with Take 1
         const compRes = await fetch('/api/compare-takes', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({
-            takeAState: TAKE_1_STATE,
-            takeBState: data.state,
+            takeAState: refTake1State,
+            takeBState: customTakeNumber === 1 ? TAKE_2_STATE : data.state,
             screenplayText,
             sceneId: 'scene_12_kitchen',
           }),
@@ -300,8 +313,8 @@ export default function SceneWorkspacePage() {
           />
 
           <SideBySideViewer
-            takeAUrl="/demo/take1.svg"
-            takeBUrl="/demo/take2.svg"
+            takeAUrl={customTakeAUrl || "/demo/take1.svg"}
+            takeBUrl={customTakeBUrl || "/demo/take2.svg"}
             takeANumber={comparison.take_a_number}
             takeBNumber={comparison.take_b_number}
             issues={comparison.issues}
@@ -353,6 +366,32 @@ export default function SceneWorkspacePage() {
             <p className="text-xs text-gray-400">
               Upload any film frame image. Gemini will perform real-time structured scene state extraction.
             </p>
+          </div>
+
+          <div className="flex items-center justify-center gap-4 text-xs font-mono">
+            <span className="text-gray-400">Target Take:</span>
+            <label className="flex items-center gap-1.5 cursor-pointer text-gray-200">
+              <input
+                type="radio"
+                name="targetTake"
+                value="2"
+                checked={customTakeNumber === 2 || customTakeNumber === 4}
+                onChange={() => setCustomTakeNumber(2)}
+                className="accent-gold-400"
+              />
+              <span>Take 2 (Compare against Take 1 Master)</span>
+            </label>
+            <label className="flex items-center gap-1.5 cursor-pointer text-gray-200">
+              <input
+                type="radio"
+                name="targetTake"
+                value="1"
+                checked={customTakeNumber === 1}
+                onChange={() => setCustomTakeNumber(1)}
+                className="accent-gold-400"
+              />
+              <span>Take 1 (New Master Reference)</span>
+            </label>
           </div>
 
           <div className="border-2 border-dashed border-surface-border rounded-xl p-6 text-center space-y-4 hover:border-gold-400 transition-colors">
